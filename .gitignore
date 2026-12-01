@@ -1,0 +1,27 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# User Data & Local Databases (NEVER commit private data)
+data/documents/*
+data/database/*
+data/extracted_text/*
+data/backups/*
+data/conversations/*
+!data/documents/.gitkeep
+!data/database/.gitkeep
+!data/extracted_text/.gitkeep
+!data/backups/.gitkeep
+!data/conversations/.gitkeep
+
+# Local Model Weights (large binaries)
+local_models/*
+!local_models/README.md
